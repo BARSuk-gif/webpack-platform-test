@@ -1,0 +1,24 @@
+{
+  "name": "webpack-platform-test",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/BARSuk-gif/webpack-platform-test#readme",
+  "bugs": {
+    "url": "https://github.com/BARSuk-gif/webpack-platform-test/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BARSuk-gif/webpack-platform-test.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@barsuk-gif/webpack-platform": "^1.0.0"
+  }
+}
